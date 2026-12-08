@@ -60,8 +60,8 @@ module Sapor
                   ['Reconquête (ESN)'],
                   ['Les Patriotes (NI)'],
                   ['Alliance Rurale (*)', 'La France humaniste (*)', 'L’Engagement (*)', 'Lutte Ouvrière (*)',
-                   'Mouvement des gilets jaunes (*)', 'Résistons! (*)', 'Union populaire républicaine (*)',
-                   'Walwari (*)']].freeze
+                   'Mouvement des gilets jaunes (*)', 'Nouvelle Énergie (*)', 'Résistons! (*)',
+                   'Union populaire républicaine (*)', 'Walwari (*)']].freeze
 
     NO_OF_SEATS = 81
 
