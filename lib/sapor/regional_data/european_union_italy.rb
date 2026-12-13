@@ -51,8 +51,8 @@ module Sapor
 
     private
 
-    COALITIONS = [['Movimento 5 Stelle (GUE/NGL)', 'Potere al Popolo (GUE/NGL)', 'Sinistra Italiana (GUE/NGL)',
-                   'Pace Terra Dignità (GUE/NGL)'],
+    COALITIONS = [['Movimento 5 Stelle (GUE/NGL)', 'Partito della Rifondazione Comunista (GUE/NGL)',
+                   'Potere al Popolo (GUE/NGL)', 'Sinistra Italiana (GUE/NGL)', 'Pace Terra Dignità (GUE/NGL)'],
                   ['Alleanza Verdi e Sinistra (Greens/EFA)', 'Europa Verde (Greens/EFA)'],
                   ['Articolo Uno (S&D)', 'Liberi e Uguali (S&D)', 'Partito Democratico (S&D)',
                    'Partito Socialista Italiano (S&D)', 'Partito Socialista Italiano–Progetto Civico Italia (S&D)'],
