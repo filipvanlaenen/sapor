@@ -48,15 +48,15 @@ module Sapor
 
     COALITIONS = [['Demokratų sąjunga „Vardan Lietuvos“ (Greens/EFA)', 'Lietuvos Žaliųjų Partija (Greens/EFA)'],
                   ['Lietuvos regionų partija (S&D)', 'Lietuvos socialdemokratų partija (S&D)'],
-                  ['Laisvės partija (RE)', 'Liberalų Sąjūdis (RE)', 'Partija „Laisvė ir teisingumas“ (RE)'],
+                  ['Centro dešinės sąjunga (RE)', 'Laisvės partija (RE)', 'Liberalų Sąjūdis (RE)'],
                   ['Tėvynės sąjunga–Lietuvos krikščionys demokratai (EPP)'],
                   ['Lietuvos lenkų rinkimų akcija (ECR)', 'Lietuvos valstiečių ir žaliųjų sąjunga (ECR)',
                    'Nacionalinis Susivienijimas (ECR)'],
                   ['Nemuno aušra (PfE)'],
                   ['Tautos ir teisingumo sąjunga (centristai, tautininkai) (ESN)'],
                   ['Darbo Partija (NI)'],
-                  ['Jaunoji Lietuva (*)', 'Krikščionių sąjunga (*)', 'Partija tvarka ir teisingumas (*)',
-                   'Politinė partija “Lietuvos sąrašas” (*)']].freeze
+                  ['Jaunoji Lietuva (*)', 'Krikščionių sąjunga (*)', 'Lietuva – visų (*)',
+                   'Partija tvarka ir teisingumas (*)', 'Politinė partija “Lietuvos sąrašas” (*)']].freeze
 
     NO_OF_SEATS = 11
 
