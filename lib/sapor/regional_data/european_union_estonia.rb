@@ -51,7 +51,7 @@ module Sapor
                   ['Sotsiaaldemokraatlik Erakond (S&D)'],
                   ['Eesti Keskerakond (RE)', 'Eesti Reformierakond (RE)', 'Raimond Kaljulaid (RE)'],
                   ['Eesti 200 (EPP)', 'Erakond Isamaa (EPP)', 'Erakond Parempoolsed (EPP)'],
-                  ['Eesti Keskerakond (ECR)', 'Eesti Rahvuslased ja Konservatiivid (ECR)'],
+                  ['Eesti Keskerakond (ECR)', 'Erakond ERK (ECR)'],
                   ['Eesti Konservatiivne Rahvaerakond (PfE)'],
                   ['Eesti Vabaerakond (*)', 'Koos (*)']].freeze
 
