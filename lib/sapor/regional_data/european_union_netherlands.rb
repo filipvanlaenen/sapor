@@ -60,8 +60,8 @@ module Sapor
                   ['Partij voor de Vrijheid (PfE)'],
                   ['Forum voor Democratie (ESN)'],
                   ['Belang van Nederland (*)', 'Bij1 (*)', 'Code Oranje (*)', 'De Nederlandse Alliantie (*)',
-                   'DENK (*)', 'Partij voor de Toekomst (*)', 'Piratenpartij (*)', 'Project 2029 (*)',
-                   'Splinter (*)', 'VooruitCVN (*)']].freeze
+                   'DENK (*)', 'Partij voor de Toekomst (*)', 'Piratenpartij (*)', 'Splinter (*)',
+                   'VooruitCVN (*)']].freeze
 
     ELECTORAL_ALLIANCES = [['GroenLinks (Greens/EFA)', 'Partij van de Arbeid (S&D)'],
                            ['Progressief Nederland (Greens/EFA)', 'Progressief Nederland (S&D)']]
